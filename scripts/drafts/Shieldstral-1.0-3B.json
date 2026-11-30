@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Shieldstral-1.0-3B-Q4_K_M",
+    "family": "Shieldstral-1.0-3B",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q4_K_M",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 2146497504
+  },
+  {
+    "name": "Shieldstral-1.0-3B-Q8_0",
+    "family": "Shieldstral-1.0-3B",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q8_0",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 3651679008
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mistral-Small-24B-Instruct-2501-Q4_K_M",
+    "family": "Mistral-Small-24B-Instruct-2501",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral",
+    "quantization": "Q4_K_M",
+    "context_length": 32768,
+    "runtime": "llama.cpp",
+    "num_layers": 40,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": null
+  },
+  {
+    "name": "Mistral-Small-24B-Instruct-2501-Q8_0",
+    "family": "Mistral-Small-24B-Instruct-2501",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral",
+    "quantization": "Q8_0",
+    "context_length": 32768,
+    "runtime": "llama.cpp",
+    "num_layers": 40,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": null
+  }
+]
