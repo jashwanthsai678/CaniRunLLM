@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Ministral-3-8B-Reasoning-2512-Q4_K_M",
+    "family": "Ministral-3-8B-Reasoning-2512",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q4_K_M",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 5198910368
+  },
+  {
+    "name": "Ministral-3-8B-Reasoning-2512-Q8_0",
+    "family": "Ministral-3-8B-Reasoning-2512",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q8_0",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 9029391264
+  }
+]
