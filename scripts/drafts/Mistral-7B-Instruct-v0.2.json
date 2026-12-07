@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mistral-7B-Instruct-v0.2-Q4_K_M",
+    "family": "Mistral-7B-Instruct-v0.2",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral",
+    "quantization": "Q4_K_M",
+    "context_length": 32768,
+    "runtime": "llama.cpp",
+    "num_layers": 32,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 4368440576
+  },
+  {
+    "name": "Mistral-7B-Instruct-v0.2-Q8_0",
+    "family": "Mistral-7B-Instruct-v0.2",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral",
+    "quantization": "Q8_0",
+    "context_length": 32768,
+    "runtime": "llama.cpp",
+    "num_layers": 32,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 7695858944
+  }
+]

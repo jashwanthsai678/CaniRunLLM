@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Devstral-Small-2-24B-Instruct-2512-Q4_K_M",
+    "family": "Devstral-Small-2-24B-Instruct-2512",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q4_K_M",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 14334438272
+  },
+  {
+    "name": "Devstral-Small-2-24B-Instruct-2512-Q8_0",
+    "family": "Devstral-Small-2-24B-Instruct-2512",
+    "parameters": "REVIEW: not in config.json, check model card",
+    "architecture": "mistral3",
+    "quantization": "Q8_0",
+    "context_length": "REVIEW",
+    "runtime": "llama.cpp",
+    "num_layers": null,
+    "num_kv_heads": null,
+    "head_dim": null,
+    "kv_cache_dtype_bits": 16,
+    "file_size_bytes": 25055308672
+  }
+]
